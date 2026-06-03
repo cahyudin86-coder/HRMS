@@ -1,0 +1,36 @@
+# Laravel
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+.env
+.env.local
+.env.*.local
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build
+/public/css/
+/public/js/
+/public/mix-manifest.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Cache
+.cache/
+composer.lock
